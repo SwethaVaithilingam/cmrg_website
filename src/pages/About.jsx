@@ -66,31 +66,31 @@ export default function About() {
           <ul className="info-list" style={{ marginTop: 24 }}>
             <li>
               <span className="info-label">Project Title</span>
-              <span className="info-value info-value--placeholder">[Project Title]</span>
+              <span className="info-value info-value--placeholder">Enhancing Mental Health Support to the Students of Government Schools in Tamil Nadu through Adolescents Helpline Services</span>
             </li>
             <li>
               <span className="info-label">Principal Investigator</span>
-              <span className="info-value info-value--placeholder">[Principal Investigator Name]</span>
+              <span className="info-value info-value--placeholder">Dr.A.Sivagami</span>
             </li>
             <li>
               <span className="info-label">Department</span>
-              <span className="info-value info-value--placeholder">[Department Name]</span>
+              <span className="info-value info-value--placeholder">Social Work</span>
             </li>
             <li>
               <span className="info-label">Institution / University</span>
-              <span className="info-value info-value--placeholder">[University / Institution Name]</span>
+              <span className="info-value info-value--placeholder">Bharathidasan University</span>
             </li>
             <li>
               <span className="info-label">Funding Agency</span>
-              <span className="info-value info-value--placeholder">[Funding Agency]</span>
+              <span className="info-value info-value--placeholder">CMRG</span>
             </li>
             <li>
               <span className="info-label">Project Duration</span>
-              <span className="info-value info-value--placeholder">[Project Duration]</span>
+              <span className="info-value info-value--placeholder">2 Years</span>
             </li>
             <li>
               <span className="info-label">Project Reference Number</span>
-              <span className="info-value info-value--placeholder">[Project Reference Number]</span>
+              <span className="info-value info-value--placeholder">CMRG2400333</span>
             </li>
           </ul>
         </div>
