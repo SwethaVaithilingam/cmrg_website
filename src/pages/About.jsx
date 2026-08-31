@@ -86,11 +86,11 @@ export default function About() {
             </li>
             <li>
               <span className="info-label">Project Duration</span>
-              <span className="info-value info-value--placeholder">2 Years</span>
+              <span className="info-value info-value--placeholder"> 15.07.2025 - 15.07.2027 (2 years) </span>
             </li>
             <li>
               <span className="info-label">Project Reference Number</span>
-              <span className="info-value info-value--placeholder">CMRG2400333</span>
+              <span className="info-value info-value--placeholder">CMRG2400333</span> 
             </li>
           </ul>
         </div>
