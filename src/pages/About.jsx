@@ -86,7 +86,7 @@ export default function About() {
             </li>
             <li>
               <span className="info-label">Project Duration</span>
-              <span className="info-value info-value--placeholder"> 15.07.2025 - 15.07.2027 (2 years) </span>
+              <span className="info-value info-value--placeholder"> 15.07.2025 - </span>
             </li>
             <li>
               <span className="info-label">Project Reference Number</span>
