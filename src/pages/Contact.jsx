@@ -20,10 +20,10 @@ export default function Contact() {
         <div className="contact-grid">
           <div className="contact-info">
             <ul className="info-list">
-              {/* <li>
+              <li>
                 <span className="info-label"><User size={14} style={{ verticalAlign: '-2px', marginRight: 6 }} aria-hidden="true" />Principal Investigator</span>
-                <span className="info-value info-value--placeholder">[Name]</span>
-              </li> */}
+                <span className="info-value info-value--placeholder">Dr.A.Sivagami</span>
+              </li>
               <li>
                 <span className="info-label"><Building2 size={14} style={{ verticalAlign: '-2px', marginRight: 6 }} aria-hidden="true" />Department</span>
                 <span className="info-value info-value--placeholder">Social Work</span>
@@ -34,7 +34,7 @@ export default function Contact() {
               </li>
               <li>
                 <span className="info-label"><Mail size={14} style={{ verticalAlign: '-2px', marginRight: 6 }} aria-hidden="true" />Email</span>
-                <span className="info-value info-value--placeholder">[Official Project Email]</span>
+                <span className="info-value info-value--placeholder">sivagami@bdu.ac.in</span>
               </li>
               <li>
                 <span className="info-label"><MapPin size={14} style={{ verticalAlign: '-2px', marginRight: 6 }} aria-hidden="true" />Address</span>
@@ -43,8 +43,21 @@ export default function Contact() {
             </ul>
 
             <div className="map-placeholder" style={{ marginTop: 24 }}>
-              [Map Placeholder]
-            </div>
+            <iframe
+              title="Bharathidasan University Location"
+              src="https://www.google.com/maps?q=Bharathidasan%20University,%20Palkalaiperur,%20Tiruchirappalli%20620024&output=embed"
+              width="100%"
+              height="250"
+              style={{
+                border: 0,
+                borderRadius: '12px',
+                display: 'block'
+              }}
+              loading="lazy"
+              allowFullScreen
+              referrerPolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
           </div>
 
           <div className="contact-form-wrap">

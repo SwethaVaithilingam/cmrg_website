@@ -1,5 +1,9 @@
 .hero {
-  background: linear-gradient(180deg, var(--purple-light) 0%, var(--white) 100%);
+  background: linear-gradient(
+    180deg,
+    var(--purple-light) 0%,
+    var(--white) 100%
+  );
   padding: 64px 0;
   border-bottom: 1px solid var(--border);
 }
@@ -28,12 +32,62 @@
   height: auto;
 }
 
+
+/* ========================================
+   GOVERNMENT LOGO + CMRG TEXT
+   ======================================== */
+
+.project-label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.tamil-nadu-logo {
+  display: block;
+  width: 55px;
+  height: 55px;
+  border-radius: 20px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.project-label .eyebrow {
+  display: block;
+  margin: 0;
+  line-height: 1.4;
+}
+
+
+/* ========================================
+   MOBILE
+   ======================================== */
+
 @media (max-width: 900px) {
   .hero-grid {
     grid-template-columns: 1fr;
   }
+
   .hero-visual {
     max-width: 380px;
     margin: 0 auto;
+  }
+}
+
+@media (max-width: 500px) {
+  .project-label {
+    gap: 10px;
+  }
+
+  .tamil-nadu-logo {
+    width: 45px;
+    height: 45px;
+  }
+
+  .project-label .eyebrow {
+    font-size: 0.85rem;
   }
 }

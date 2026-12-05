@@ -186,19 +186,19 @@ export default function Home() {
           <ul className="info-list grid grid-4" style={{ gap: 24 }}>
             <li>
               <span className="info-label">Principal Investigator</span>
-              <span className="info-value info-value--placeholder">[Principal Investigator Name]</span>
+              <span className="info-value info-value--placeholder">Dr.A.Sivagami</span>
             </li>
             <li>
               <span className="info-label">Institution</span>
-              <span className="info-value info-value--placeholder">[University / Institution Name]</span>
+              <span className="info-value info-value--placeholder">Bharathidasan University</span>
             </li>
             <li>
               <span className="info-label">Funding Agency</span>
-              <span className="info-value info-value--placeholder">[Funding Agency]</span>
+              <span className="info-value info-value--placeholder">Chief Minister Research Fund(CMRG)</span>
             </li>
             <li>
               <span className="info-label">Project Reference</span>
-              <span className="info-value info-value--placeholder">[Project Reference Number]</span>
+              <span className="info-value info-value--placeholder">CMRG2400333</span>
             </li>
           </ul>
         </div>

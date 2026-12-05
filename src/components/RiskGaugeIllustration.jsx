@@ -50,9 +50,9 @@ export default function RiskGaugeIllustration() {
         <path d="M 40 108 Q 20 88 0 108" fill="none" stroke="#7A4AA3" strokeWidth="5" strokeLinecap="round" />
       </g>
 
-      <text x="240" y="405" textAnchor="middle" fontFamily="Source Sans 3, sans-serif" fontSize="12" fill="#5B5866">
+      {/* <text x="240" y="405" textAnchor="middle" fontFamily="Source Sans 3, sans-serif" fontSize="12" fill="#5B5866">
         Screening supports early identification and referral
-      </text>
+      </text> */}
     </svg>
   )
 }

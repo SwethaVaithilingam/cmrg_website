@@ -37,15 +37,15 @@ export default function Footer() {
         <div className="footer-col">
           <h4 className="footer-heading">Institution</h4>
           <ul className="footer-plain">
-            <li>[University / Institution Name]</li>
-            <li>[Department Name]</li>
-            <li>[Official Project Email]</li>
+            <li>Bharathidasan University</li>
+            <li>Social Work</li>
+            <li>sivagami@bdu.ac.in</li>
           </ul>
         </div>
       </div>
 
       <div className="footer-bottom container">
-        <p>© 2026 [Institution / Project Name]. All rights reserved.</p>
+        <p>© 2026 Bharathidasan University. All rights reserved.</p>
       </div>
     </footer>
   )

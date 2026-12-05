@@ -7,10 +7,12 @@ export default function Hero() {
     <section className="hero">
       <div className="container hero-grid">
         <div className="hero-copy fade-in">
+          <div className='project-label'>
+           <img src="/assets/tamilnadu_logo_web.png" alt="Government of Tamil Nadu" className="tamil-nadu-logo" />
           <span className="eyebrow">CMRG / Government-Funded Research Project</span>
+          </div>
           <h1 className="hero-title">
-            Enhancing Mental Health Support to the Students of Government
-            Schools in Tamil Nadu through Adolescents Helpline Services
+            Enhancing Mental Health Support to the Students of Government Schools in Tamil Nadu through Adolescents Helpline Services
           </h1>
           <p className="hero-sub">
             This project focuses on developing a mobile-based platform to help
