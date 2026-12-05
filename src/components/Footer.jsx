@@ -38,7 +38,7 @@ export default function Footer() {
           <h4 className="footer-heading">Institution</h4>
           <ul className="footer-plain">
             <li>Bharathidasan University</li>
-            <li>Social Work</li>
+            <li>Department Social Work</li>
             <li>sivagami@bdu.ac.in</li>
           </ul>
         </div>
